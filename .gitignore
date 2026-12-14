@@ -1,0 +1,9 @@
+*
+!/.github/
+!/.github/workflows/
+!/.github/workflows/catalog.yml
+!/.gitignore
+!/catalog.ts
+!/catalog.json
+!/README.md
+!/CONTRIBUTING.md

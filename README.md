@@ -1,2 +1,20 @@
-# demos
-Public Truss product walkthroughs and versioned MP4 downloads
+# Truss demos
+
+Product walkthroughs for Truss Partners and Tango Finance.
+
+| Demo | Recording type | Latest video |
+| --- | --- | --- |
+| Strategy creation or reuse | — | No recording yet |
+| Vault curation | — | No recording yet |
+| Deposit | — | No recording yet |
+| Withdrawal through payout | — | No recording yet |
+| Automatic rebalancing | — | No recording yet |
+| Full walkthrough | — | No recording yet |
+
+Share a download link above to follow future updates. For a specific recording,
+use its version in [release history](https://github.com/trusslabs/demos/releases).
+
+Rehearsals show steps without submitting transactions. Recorded executions show
+past activity. Amounts and timing can vary.
+
+[File checksums](catalog.json) · [Publishing guide](CONTRIBUTING.md)
