@@ -1,0 +1,30 @@
+name: Catalog
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Verify catalog and stable links
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [[ -n "$BASE" ]] && git cat-file -e "$BASE:catalog.json"; then
+            git show "$BASE:catalog.json" > "$RUNNER_TEMP/base.json"
+            node catalog.ts "$RUNNER_TEMP/base.json" > "$RUNNER_TEMP/README.md"
+          else
+            node catalog.ts > "$RUNNER_TEMP/README.md"
+          fi
+          diff -u README.md "$RUNNER_TEMP/README.md"
