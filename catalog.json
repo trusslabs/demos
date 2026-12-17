@@ -1,4 +1,10 @@
 {
-  "tag": null,
-  "videos": {}
+  "tag": "demo-20261217-033000",
+  "videos": {
+    "strategy-creation": {
+      "label": "Recorded execution",
+      "bytes": 3682973,
+      "sha256": "7e4d0c7ae84f7c57239821b11be262d89b62fe4b7b63cfcdbc775c37e2cb4245"
+    }
+  }
 }

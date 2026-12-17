@@ -4,7 +4,7 @@ Product walkthroughs for Truss Partners and Tango Finance.
 
 | Demo | Recording type | Latest video |
 | --- | --- | --- |
-| Strategy creation or reuse | — | No recording yet |
+| Strategy creation or reuse | Recorded execution | [Download MP4](https://github.com/trusslabs/demos/releases/latest/download/strategy-creation.mp4) |
 | Vault curation | — | No recording yet |
 | Deposit | — | No recording yet |
 | Withdrawal through payout | — | No recording yet |
